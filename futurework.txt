@@ -1,0 +1,43 @@
+===============================
+POSSIBLE IMPROVEMENTS
+===============================
+
+**1. API REQUEST OPTIMIZATION**
+-------------------------------
+API requests can be managed more efficiently, especially under high load or 
+when scaling is required.
+
+**2. OCR AND LAYOUT AWARENESS**
+-------------------------------
+PaddleOCR effectively detects text but lacks document layout understanding. 
+Paragraphs are currently formed using mathematical rules (like spacing and alignment), 
+which work well for standard single-column documents.
+
+However, this approach may not perform accurately on multi-column layouts, such as 
+newspapers or research papers. These edge cases could be better handled using advanced 
+layout detection tools like Microsoft's DiT (Document Image Transformer).
+
+**3. COMPONENT HANDLING (TABLES, HEADINGS)**
+--------------------------------------------
+The current logic is fairly robust for various document components, including 
+tables and headings. However, detection and rendering of these elements can be 
+made more precise with improved structural analysis.
+
+**4. FONT DETECTION AND CLASSIFICATION**
+----------------------------------------
+Font size is currently assigned based on available space, without specifically 
+identifying headers, subheadings, or table styles. Incorporating smarter font 
+detection and semantic classification could significantly enhance document 
+readability and formatting consistency.
+
+**5. SECURITY CONCERNS**
+------------------------
+While the script works well in a local setup, scaling it for broader use 
+(e.g., cloud or shared servers) would require addressing security concerns, 
+such as API key protection, input validation, and access control.
+
+**6. SUMMARIZATION SPEED**
+--------------------------
+The summarization step can be made faster by optimizing text chunking, 
+parallel processing, or switching to lighter summarization models. This 
+would improve the overall runtime of the pipeline, especially for large documents.

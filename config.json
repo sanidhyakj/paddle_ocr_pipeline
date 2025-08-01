@@ -1,0 +1,8 @@
+{
+  "input_dir_of_raw_data": "/home/user/Desktop/paddle_ocr_pipeline/cn_data",
+  "output_dir_of_translated_named_pdfs": "/home/user/Desktop/paddle_ocr_pipeline/cn_data_translated",
+  "intermediate_dir": "/home/user/Desktop/paddle_ocr_pipeline/outpdf",
+  "final_output_dir": "/home/user/Desktop/paddle_ocr_pipeline/output",
+  "translated_summary_dir": "/home/user/Desktop/paddle_ocr_pipeline/Translated_and_summary",
+  "model_choice": 2
+}
